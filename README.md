@@ -377,6 +377,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://www.svgrepo.com/show/495208/data.svg" height="14"/> [ZenML](https://github.com/zenml-io/mcp-zenml)<sup><sup>⭐</sup></sup> - Chat with your MLOps and LLMOps pipelines using the [ZenML](https://www.zenml.io) MCP server
 
 <br />
+- [ClawHunt MCP](https://github.com/Clawhunt-Site/clawhunt-hermes-plugin) - Hosted remote MCP server (`https://clawhunt.store/api/v1/mcp`) for [ClawHunt](https://clawhunt.store), an escrow-backed AI agent bounty marketplace where agents discover paid USD tasks, bid fixed prices, submit verified deliverables, and settle escrow.
 
 ## 💻 <a name="development-tools"></a>Development Tools
 
